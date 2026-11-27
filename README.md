@@ -2,7 +2,7 @@
 
 Guía independiente, sin fines de lucro y no oficial para información turística y divulgación cultural, en español de Perú. Plaza Mayor de Ayacucho, Plaza Mayor de Huamanga y Plaza de Armas identifican el mismo lugar según la ficha de MINCETUR.
 
-Astro 7.3.2 estático, Tailwind 4.3.3, TypeScript 6.0.3, Wrangler 4.130.0, Node 24.21.0 y pnpm 12.3.4. Las dependencias permanecen fijadas. `pnpm-workspace.yaml` permite únicamente las versiones bloqueadas de los scripts nativos necesarios.
+Astro 7.4.7 estático, Tailwind 4.3.3, TypeScript 6.0.3, Wrangler 4.168.0, Node 24.21.0 y pnpm 12.3.4. Las dependencias permanecen fijadas. `pnpm-workspace.yaml` permite únicamente las versiones bloqueadas de los scripts nativos necesarios.
 
 Instalar con `pnpm install --frozen-lockfile`; ejecutar `pnpm check`, `pnpm build`, `pnpm verify:source` y `pnpm verify:dist`. `wrangler deploy --dry-run` comprueba el empaquetado local. El Worker existente se llama `plazaayacucho`; no se crean dominios ni bindings adicionales durante estas comprobaciones.
 

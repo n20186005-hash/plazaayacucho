@@ -303,6 +303,18 @@ export const guides = [
     summary: 'El templo histórico del centro, a unos pasos de la plaza.'
   },
   {
+    slug: 'templo-la-merced', group: 'patrimonio', h1: 'Templo de La Merced',
+    title: 'Templo de La Merced en Ayacucho: ubicación y visita',
+    description: 'Ubicación, arquitectura y visita al Templo de La Merced en Ayacucho según PROMPERÚ.',
+    summary: 'Templo renacentista en el jirón 2 de Mayo, con visitas en horario de misa.'
+  },
+  {
+    slug: 'museo-historico-regional-hipolito-unanue', group: 'patrimonio', h1: 'Museo Histórico Regional Hipólito Unanue',
+    title: 'Museo Histórico Regional Hipólito Unanue: visita desde la plaza',
+    description: 'Colecciones, ubicación y acceso al Museo Histórico Regional Hipólito Unanue de Ayacucho.',
+    summary: 'Museo arqueológico y antropológico en la avenida Independencia.'
+  },
+  {
     slug: 'templo-san-agustin',
     group: 'patrimonio',
     h1: 'Templo de San Agustín',
